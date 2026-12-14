@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design System & UI Kit — Aether AI SaaS Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/aether.css" />
+  
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <a href="index.html" class="brand-lockup">
+          <span class="brand-mark">A</span>
+          <span>Aether</span>
+        </a>
+        <span class="workspace-pill">Pro</span>
+      </div>
+      <button class="sidebar-search-btn" onclick="Aether.openCmdK()">
+        <span>Search or jump…</span>
+        <span class="kbd">⌘K</span>
+      </button>
+      <nav class="sidebar-nav"><div class="nav-group"><div class="nav-group-label">Analytics</div><a class="nav-item" href="index.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span>Overview</span></span></a><a class="nav-item" href="analytics.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg><span>Product Analytics</span></span></a><a class="nav-item" href="ai-usage.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg><span>AI Telemetry</span></span><span class="nav-count">Live</span></a><a class="nav-item" href="revenue.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span>Revenue & MRR</span></span></a></div><div class="nav-group"><div class="nav-group-label">Workspace</div><a class="nav-item" href="ai-playground.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg><span>AI Playground</span></span><span class="nav-count">New</span></a><a class="nav-item" href="customers.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Customers</span></span><span class="nav-count">2.4k</span></a><a class="nav-item" href="customer-detail.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Customer 360°</span></span></a><a class="nav-item" href="issues.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg><span>Issues</span></span><span class="nav-count">18</span></a><a class="nav-item" href="kanban.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="5" height="18" rx="1"/><rect x="10" y="3" width="5" height="12" rx="1"/><rect x="17" y="3" width="4" height="15" rx="1"/></svg><span>Sprint Board</span></span></a><a class="nav-item" href="inbox.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg><span>Support Inbox</span></span><span class="nav-count">4</span></a><a class="nav-item" href="deployments.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg><span>Deployments</span></span></a><a class="nav-item" href="calendar.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>Roadmap</span></span></a><a class="nav-item" href="changelog.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>Changelog</span></span></a></div><div class="nav-group"><div class="nav-group-label">Billing</div><a class="nav-item" href="invoices.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg><span>Invoices</span></span></a><a class="nav-item" href="pricing.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg><span>Plans & Pricing</span></span></a><a class="nav-item" href="checkout.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span>Checkout</span></span></a></div><div class="nav-group"><div class="nav-group-label">Developer</div><a class="nav-item" href="api-keys.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg><span>API Keys</span></span></a><a class="nav-item" href="team.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Team & RBAC</span></span></a><a class="nav-item" href="audit-log.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Audit Log</span></span></a><a class="nav-item" href="settings.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span>Settings</span></span></a><a class="nav-item active" href="components.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg><span>UI Kit</span></span><span class="nav-count">12</span></a><a class="nav-item" href="emails.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg><span>Email Templates</span></span><span class="nav-count">4</span></a><a class="nav-item" href="docs.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>Documentation</span></span></a></div><div class="nav-group"><div class="nav-group-label">Marketing & Auth</div><a class="nav-item" href="landing.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span>SaaS Landing</span></span></a><a class="nav-item" href="onboarding.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg><span>Onboarding Wizard</span></span><span class="nav-count">3</span></a><a class="nav-item" href="login.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>Sign In</span></span></a><a class="nav-item" href="signup.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>Create Workspace</span></span></a><a class="nav-item" href="forgot-password.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>Reset Password</span></span></a><a class="nav-item" href="404.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>404 Status</span></span></a></div></nav>
+      <div class="sidebar-footer">
+        <div class="user-chip">
+          <div class="avatar">EL</div>
+          <div class="user-meta">
+            <strong>Elena Lin</strong>
+            <span>elena@aether.dev</span>
+          </div>
+        </div>
+        <button class="btn btn-sm btn-ghost" onclick="Aether.toggleTheme()" title="Toggle Theme" data-theme-label>Light</button>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" onclick="Aether.toggleSidebar()" aria-label="Menu">☰</button>
+          <div class="breadcrumb">
+            <span>Aether</span>
+            <span class="sep">/</span>
+            <span>Developer</span>
+            <span class="sep">/</span>
+            <span class="current">Design System & UI Kit</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button class="btn btn-sm" onclick="Aether.openCmdK()">⌘K Command</button>
+          <button class="btn btn-sm" onclick="Aether.toggleTheme()" data-theme-label>Light</button>
+          <a href="landing.html" class="btn btn-sm btn-ghost">Landing</a>
+          <a href="docs.html" class="btn btn-sm btn-ghost">Docs</a>
+        </div>
+      </header>
+
+      <main class="page-body">
+        <div class="page-head">
+          <div>
+            <h1>Design System & UI Kit</h1>
+            <p>Complete 10-section interactive primitive kit for assembling custom SaaS screens.</p>
+          </div>
+          <div class="page-actions"><button class="btn" onclick="Aether.toggleTheme()">Preview Theme</button></div>
+        </div>
+        
+      <div class="grid grid-2">
+        <!-- 1. Buttons -->
+        <div class="card card-pad">
+          <h2 class="card-title" style="margin-bottom:12px;">1. Buttons & Action Hierarchy</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+            <button class="btn btn-primary" onclick="Aether.toast('Primary action')">Primary</button>
+            <button class="btn btn-accent" onclick="Aether.toast('Accent action')">Accent</button>
+            <button class="btn" onclick="Aether.toast('Secondary action')">Secondary</button>
+            <button class="btn btn-ghost">Ghost</button>
+            <button class="btn btn-danger">Danger</button>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button class="btn btn-sm btn-primary">Small Primary</button>
+            <button class="btn btn-sm">Small Default</button>
+            <button class="btn btn-sm btn-accent">⌘K Shortcut</button>
+          </div>
+        </div>
+
+        <!-- 2. Badges & Status Dots -->
+        <div class="card card-pad">
+          <h2 class="card-title" style="margin-bottom:12px;">2. Status Badges & Semantic Pills</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <span class="badge badge-emerald"><span class="dot dot-emerald"></span>Operational</span>
+            <span class="badge badge-accent"><span class="dot dot-accent"></span>In Review</span>
+            <span class="badge badge-amber"><span class="dot dot-amber"></span>Degraded</span>
+            <span class="badge badge-rose"><span class="dot dot-rose"></span>Incident</span>
+            <span class="badge badge-sky"><span class="dot dot-sky"></span>Streaming</span>
+            <span class="badge">Neutral</span>
+            <span class="badge mono">v4.12.0</span>
+          </div>
+        </div>
+
+        <!-- 3. Alerts & Banners -->
+        <div class="card card-pad" style="display:grid;gap:10px;">
+          <h2 class="card-title">3. Contextual Alerts & Callouts</h2>
+          <div class="alert alert-emerald"><strong>Deployed:</strong> Production build dpl_9f4a2c promoted globally in 38s.</div>
+          <div class="alert alert-accent"><strong>Tip:</strong> Press ⌘K anywhere to jump across all 29 Aether pages.</div>
+          <div class="alert alert-amber"><strong>Quota Warning:</strong> Workspace reached 85% of monthly AI token allowance.</div>
+          <div class="alert alert-rose"><strong>Webhook Failed:</strong> Endpoint returned HTTP 502 — automatic retry in 60s.</div>
+        </div>
+
+        <!-- 4. Form Controls & Switches -->
+        <div class="card card-pad" style="display:grid;gap:12px;">
+          <h2 class="card-title">4. Form Controls, Validation & Switches</h2>
+          <div class="grid grid-2">
+            <div><label class="kpi-label" style="display:block;margin-bottom:4px;">Workspace Name</label><input class="input" style="width:100%;" value="Aether Labs" /></div>
+            <div><label class="kpi-label" style="display:block;margin-bottom:4px;">Region Select</label><select class="select" style="width:100%;"><option>US-East (iad1)</option><option>EU-West (fra1)</option></select></div>
+          </div>
+          <div><label class="kpi-label" style="display:block;margin-bottom:4px;color:var(--rose);">Invalid Input State</label><input class="input" style="width:100%;border-color:var(--rose);" value="invalid-slug!!" /><div style="font-size:11.5px;color:var(--rose);margin-top:4px;">Slug may only contain lowercase letters, numbers, and hyphens.</div></div>
+          <div style="display:flex;align-items:center;justify-content:space-between;padding-top:4px;">
+            <span style="font-size:13px;">Enable Edge Prompt Caching</span>
+            <label class="switch"><input type="checkbox" checked onchange="Aether.toast('Toggled prompt cache')" /><span class="switch-slider"></span></label>
+          </div>
+        </div>
+
+        <!-- 5. Interactive Tabs -->
+        <div class="card card-pad">
+          <h2 class="card-title" style="margin-bottom:12px;">5. Segmented Tabs</h2>
+          <div class="segmented" style="margin-bottom:12px;">
+            <button class="seg-btn active" onclick="uiTab('ut1')">Overview</button>
+            <button class="seg-btn" onclick="uiTab('ut2')">JSON Payload</button>
+            <button class="seg-btn" onclick="uiTab('ut3')">Headers</button>
+          </div>
+          <div id="ut1" class="ui-tp" style="font-size:13px;color:var(--text-2);">Clean hairline segmented control for switching analytics ranges, views, and inspector tabs.</div>
+          <pre id="ut2" class="ui-tp mono" style="display:none;margin:0;padding:10px;background:var(--bg);border-radius:8px;font-size:12px;color:var(--text-2);">{ "status": "ok", "latency_ms": 118, "cached": true }</pre>
+          <div id="ut3" class="ui-tp mono" style="display:none;font-size:12px;color:var(--text-2);">x-aether-region: iad1 · x-ratelimit-remaining: 1994</div>
+        </div>
+
+        <!-- 6. Interactive Accordion -->
+        <div class="card card-pad">
+          <h2 class="card-title" style="margin-bottom:12px;">6. Accordion / Disclosure</h2>
+          <div class="acc-item open">
+            <button class="acc-head" onclick="this.parentElement.classList.toggle('open')"><span>Zero jQuery & Zero Build Step?</span><span>+</span></button>
+            <div class="acc-body">Yes. Every page ships as clean standalone HTML + CSS custom properties + Vanilla JS.</div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-head" onclick="this.parentElement.classList.toggle('open')"><span>Dark & Light Theme Persistence</span><span>+</span></button>
+            <div class="acc-body">Theme preference is stored in localStorage and automatically syncs Chart.js axis colors.</div>
+          </div>
+        </div>
+
+        <!-- 7. Modal & Slide-Over Drawer -->
+        <div class="card card-pad">
+          <h2 class="card-title" style="margin-bottom:10px;">7. Overlays: Modal, Drawer & ⌘K</h2>
+          <p class="muted" style="font-size:13px;margin:0 0 14px;">Test live interactive overlays built into Aether runtime:</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button class="btn btn-primary" onclick="Aether.openModal('demo-modal')">Open Modal</button>
+            <button class="btn" onclick="Aether.openDrawer('Slide-Over Inspector', '<p class=muted>Zero-dependency slide-over drawer for CRM details, invoice previews, and live logs.</p><div style=margin-top:16px><button class=\'btn btn-primary\' onclick=\'Aether.closeDrawer()\'>Got it</button></div>')">Open Drawer</button>
+            <button class="btn btn-accent" onclick="Aether.openCmdK()">Open ⌘K</button>
+          </div>
+        </div>
+
+        <!-- 8. Progress, Skeletons & Avatar Stack -->
+        <div class="card card-pad" style="display:grid;gap:14px;">
+          <h2 class="card-title">8. Progress, Skeleton Loaders & Avatars</h2>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:5px;"><span>Monthly Token Quota</span><span class="mono">68%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:68%;"></div></div>
+          </div>
+          <div style="display:grid;gap:6px;"><div class="skel" style="width:72%;"></div><div class="skel" style="width:48%;"></div></div>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <div class="avatar-stack">
+              <div class="avatar">EL</div><div class="avatar">MK</div><div class="avatar">SR</div><div class="avatar" style="background:var(--accent);">+9</div>
+            </div>
+            <span class="subtle" style="font-size:12px;">12 active collaborators</span>
+          </div>
+        </div>
+
+        <!-- 9. Pagination & Empty State -->
+        <div class="card card-pad">
+          <h2 class="card-title" style="margin-bottom:12px;">9. Table Pagination</h2>
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+            <span class="muted" style="font-size:12.5px;">Showing <strong class="mono">1–10</strong> of <strong class="mono">248</strong> results</span>
+            <div class="pagination">
+              <button class="page-pill">←</button><button class="page-pill active">1</button><button class="page-pill">2</button><button class="page-pill">3</button><button class="page-pill">→</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card card-pad" style="text-align:center;padding:28px 20px;">
+          <span class="badge badge-accent" style="margin-bottom:10px;">10. Empty State Pattern</span>
+          <div style="font-weight:600;font-size:15px;">No webhook endpoints configured</div>
+          <p class="muted" style="font-size:12.5px;margin:6px auto 14px;max-width:300px;">Add a signed HTTPS endpoint to receive real-time billing and AI usage events.</p>
+          <a href="api-keys.html" class="btn btn-sm btn-primary">+ Add Endpoint</a>
+        </div>
+      </div>
+
+      <div class="modal-bd" id="demo-modal" onclick="if(event.target===this)Aether.closeModal('demo-modal')">
+        <div class="modal-card">
+          <div class="modal-head"><strong>Confirm Production Promotion</strong><button class="btn btn-sm btn-ghost" onclick="Aether.closeModal('demo-modal')">✕</button></div>
+          <div class="modal-body"><p class="muted" style="margin:0;">Promote build <span class="mono">dpl_9f4a2c</span> to all 3 global edge regions? Zero downtime rollback remains available.</p></div>
+          <div class="modal-foot"><button class="btn" onclick="Aether.closeModal('demo-modal')">Cancel</button><button class="btn btn-primary" onclick="Aether.closeModal('demo-modal');Aether.toast('Promoted to production!')">Confirm Promote</button></div>
+        </div>
+      </div>
+    
+      </main>
+    </div>
+  </div>
+  <script src="assets/js/aether.js"></script>
+  <script>
+      window.uiTab = function(id) {
+        document.querySelectorAll('.ui-tp').forEach(el => el.style.display = 'none');
+        document.getElementById(id).style.display = 'block';
+      };
+    </script>
+</body>
+</html>

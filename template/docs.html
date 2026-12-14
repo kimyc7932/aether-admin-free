@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documentation — Aether AI SaaS Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/aether.css" />
+  
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <a href="index.html" class="brand-lockup">
+          <span class="brand-mark">A</span>
+          <span>Aether</span>
+        </a>
+        <span class="workspace-pill">Pro</span>
+      </div>
+      <button class="sidebar-search-btn" onclick="Aether.openCmdK()">
+        <span>Search or jump…</span>
+        <span class="kbd">⌘K</span>
+      </button>
+      <nav class="sidebar-nav"><div class="nav-group"><div class="nav-group-label">Analytics</div><a class="nav-item" href="index.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span>Overview</span></span></a><a class="nav-item" href="analytics.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg><span>Product Analytics</span></span></a><a class="nav-item" href="ai-usage.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg><span>AI Telemetry</span></span><span class="nav-count">Live</span></a><a class="nav-item" href="revenue.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span>Revenue & MRR</span></span></a></div><div class="nav-group"><div class="nav-group-label">Workspace</div><a class="nav-item" href="ai-playground.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg><span>AI Playground</span></span><span class="nav-count">New</span></a><a class="nav-item" href="customers.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Customers</span></span><span class="nav-count">2.4k</span></a><a class="nav-item" href="customer-detail.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Customer 360°</span></span></a><a class="nav-item" href="issues.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg><span>Issues</span></span><span class="nav-count">18</span></a><a class="nav-item" href="kanban.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="5" height="18" rx="1"/><rect x="10" y="3" width="5" height="12" rx="1"/><rect x="17" y="3" width="4" height="15" rx="1"/></svg><span>Sprint Board</span></span></a><a class="nav-item" href="inbox.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg><span>Support Inbox</span></span><span class="nav-count">4</span></a><a class="nav-item" href="deployments.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg><span>Deployments</span></span></a><a class="nav-item" href="calendar.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>Roadmap</span></span></a><a class="nav-item" href="changelog.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>Changelog</span></span></a></div><div class="nav-group"><div class="nav-group-label">Billing</div><a class="nav-item" href="invoices.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg><span>Invoices</span></span></a><a class="nav-item" href="pricing.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg><span>Plans & Pricing</span></span></a><a class="nav-item" href="checkout.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span>Checkout</span></span></a></div><div class="nav-group"><div class="nav-group-label">Developer</div><a class="nav-item" href="api-keys.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg><span>API Keys</span></span></a><a class="nav-item" href="team.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Team & RBAC</span></span></a><a class="nav-item" href="audit-log.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Audit Log</span></span></a><a class="nav-item" href="settings.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span>Settings</span></span></a><a class="nav-item" href="components.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg><span>UI Kit</span></span><span class="nav-count">12</span></a><a class="nav-item" href="emails.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg><span>Email Templates</span></span><span class="nav-count">4</span></a><a class="nav-item active" href="docs.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>Documentation</span></span></a></div><div class="nav-group"><div class="nav-group-label">Marketing & Auth</div><a class="nav-item" href="landing.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span>SaaS Landing</span></span></a><a class="nav-item" href="onboarding.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg><span>Onboarding Wizard</span></span><span class="nav-count">3</span></a><a class="nav-item" href="login.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>Sign In</span></span></a><a class="nav-item" href="signup.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>Create Workspace</span></span></a><a class="nav-item" href="forgot-password.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>Reset Password</span></span></a><a class="nav-item" href="404.html"><span class="nav-item-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>404 Status</span></span></a></div></nav>
+      <div class="sidebar-footer">
+        <div class="user-chip">
+          <div class="avatar">EL</div>
+          <div class="user-meta">
+            <strong>Elena Lin</strong>
+            <span>elena@aether.dev</span>
+          </div>
+        </div>
+        <button class="btn btn-sm btn-ghost" onclick="Aether.toggleTheme()" title="Toggle Theme" data-theme-label>Light</button>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" onclick="Aether.toggleSidebar()" aria-label="Menu">☰</button>
+          <div class="breadcrumb">
+            <span>Aether</span>
+            <span class="sep">/</span>
+            <span>Docs</span>
+            <span class="sep">/</span>
+            <span class="current">Documentation</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button class="btn btn-sm" onclick="Aether.openCmdK()">⌘K Command</button>
+          <button class="btn btn-sm" onclick="Aether.toggleTheme()" data-theme-label>Light</button>
+          <a href="landing.html" class="btn btn-sm btn-ghost">Landing</a>
+          <a href="docs.html" class="btn btn-sm btn-ghost">Docs</a>
+        </div>
+      </header>
+
+      <main class="page-body">
+        <div class="page-head">
+          <div>
+            <h1>Documentation</h1>
+            <p>Architecture, CSS tokens, Chart.js theming, and zero-dependency integration.</p>
+          </div>
+          <div class="page-actions"></div>
+        </div>
+        
+      <div class="grid grid-12">
+        <div class="card card-pad col-8" style="display:grid;gap:20px;">
+          <div><h2 class="card-title">Quick Start (Zero Build Step)</h2><p class="card-subtitle">29 Production HTML Pages · Chart.js v4 · Zero jQuery · Light & Dark Mode</p></div>
+          <div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;"><strong style="font-size:13px;">1. Run Local Preview</strong><button class="btn btn-sm" onclick="Aether.copy('npx serve dist -l 4173','command')">Copy</button></div>
+            <pre class="mono" style="margin:0;padding:14px;border-radius:10px;background:var(--bg);border:1px solid var(--border);font-size:12px;color:var(--text-2);">npx serve dist -l 4173</pre>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;"><strong style="font-size:13px;">2. Customize Brand Accent Token</strong><button class="btn btn-sm" onclick="Aether.copy(':root { --accent: #6366f1; --bg: #09090b; }','CSS snippet')">Copy</button></div>
+            <pre class="mono" style="margin:0;padding:14px;border-radius:10px;background:var(--bg);border:1px solid var(--border);font-size:12px;color:var(--text-2);">:root {
+  --bg: #09090b;
+  --surface: #111114;
+  --accent: #6366f1;
+  --border: rgba(255, 255, 255, 0.08);
+}</pre>
+          </div>
+          <div>
+            <strong style="font-size:13px;display:block;margin-bottom:8px;">3. Core CSS Design Tokens</strong>
+            <div class="table-wrap"><table class="a-table"><thead><tr><th>Variable</th><th>Dark Value</th><th>Light Value</th><th>Usage</th></tr></thead><tbody><tr><td class="mono">--bg</td><td class="mono">#09090b</td><td class="mono">#fafafa</td><td class="muted">Page canvas background</td></tr><tr><td class="mono">--surface</td><td class="mono">#111114</td><td class="mono">#ffffff</td><td class="muted">Primary card & modal surface</td></tr><tr><td class="mono">--border</td><td class="mono">rgba(255,255,255,0.08)</td><td class="mono">#e4e4e7</td><td class="muted">1px hairline border</td></tr><tr><td class="mono">--accent</td><td class="mono">#6366f1</td><td class="mono">#4f46e5</td><td class="muted">Primary indigo brand accent</td></tr><tr><td class="mono">--emerald</td><td class="mono">#10b981</td><td class="mono">#059669</td><td class="muted">Positive / healthy status</td></tr></tbody></table></div>
+          </div>
+        </div>
+        <div class="card card-pad col-4" style="height:fit-content;display:grid;gap:14px;">
+          <h2 class="card-title">Package Structure</h2>
+          <pre class="mono" style="margin:0;padding:14px;border-radius:10px;background:var(--bg);border:1px solid var(--border);font-size:11.5px;line-height:1.65;color:var(--text-2);">aether-saas-admin/
+├── dist/
+│   ├── assets/css/aether.css
+│   ├── assets/js/aether.js
+│   ├── index.html ... (29 pages)
+├── src/
+│   ├── layout.py
+│   ├── build_pages.py
+│   └── build_extra_pages.py
+├── package.json
+└── README.md</pre>
+          <a href="components.html" class="btn btn-primary" style="width:100%;">Explore 10-Section UI Kit →</a>
+        </div>
+      </div>
+    
+      </main>
+    </div>
+  </div>
+  <script src="assets/js/aether.js"></script>
+  
+</body>
+</html>
