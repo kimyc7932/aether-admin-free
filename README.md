@@ -24,7 +24,7 @@ Open `template/index.html` directly in any browser — no Webpack, no Vite, no b
 | **SaaS Marketing Landing Page + 3-Step Onboarding Wizard** | — | :white_check_mark: | :white_check_mark: |
 | **+ Full 118-Page BlueSky Bootstrap 5.3 Suite** | — | — | :white_check_mark: |
 
-:point_right: **[Get Full 29-Page Aether Pro ($29 on Gumroad)](https://kimycreations.gumroad.com/l/fsnvez)** &nbsp;|&nbsp; :fire: **[Get 147-Page Dual Bundle: Aether + BlueSky ($49)](https://kimycreations.gumroad.com/l/sseyz)**
+:point_right: **[Get Full 29-Page Aether Pro ($29 on Gumroad)](https://kimycreations.gumroad.com/l/fsnvez)** &nbsp;|&nbsp; :shopping_cart: **[Buy on Codester](https://www.codester.com/items/80147/aether-minimal-ai-saas-admin-dashboard?ref=seungwookim)** &nbsp;|&nbsp; :fire: **[Get 147-Page Dual Bundle ($49)](https://kimycreations.gumroad.com/l/sseyz)**
 
 ---
 
